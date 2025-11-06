@@ -1,0 +1,11 @@
+<category id="mlcBlocks" name="mlcBlocks" colour="290">
+<category id="Env-Sensors" name="Env-Sensors">
+<block type="pms5003t_update"></block>
+<block type="pms5003t_get"></block>
+<block type="mq135_update"></block>
+<block type="mq135_get"></block>
+<block type="mq7_update"></block>
+<block type="mq7_get"></block>
+<block type="dsco220_get"></block>
+</category>
+</category>

@@ -1,0 +1,8 @@
+<xml>
+<category>
+<name>mlcBlocks</name><replace>Mlc</replace>
+</category>
+<category>
+<name>Env-Sensors</name><replace>Env-Sensors</replace>
+</category>
+</xml>
